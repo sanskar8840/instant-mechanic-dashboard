@@ -1,0 +1,20 @@
+Subject: Full Stack Developer Internship Assignment Submission – Sanskar Yadav
+
+Hi Team Instant Mechanic,
+
+Thank you for the opportunity. Please find my completed Full Stack Developer Internship technical assignment below.
+
+Name: Sanskar Yadav
+GitHub Repository: <ADD_GITHUB_URL>
+Live Vercel URL: <ADD_VERCEL_URL>
+Live Backend URL: <ADD_BACKEND_URL>
+API Documentation: <ADD_API_DOCS_URL>
+
+Architecture: The React/Vite frontend consumes a Node.js/Express REST API backed by MongoDB. Socket.IO is used to broadcast booking-status updates so active dashboards refresh operational data without a full-page reload.
+
+AI tools used: <EDIT THIS TO MATCH YOUR ACTUAL USAGE>
+
+What I am most proud of: <PERSONALIZE THIS – e.g. live status updates, server-side filtering/pagination, polished dashboard UX>
+
+Regards,
+Sanskar Yadav
